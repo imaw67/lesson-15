@@ -1,0 +1,66 @@
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	
+
+}
+
+body {
+	background-image: url(./photo_2025-09-09_18-55-03.jpg);
+	background-repeat: no-repeat;
+	background-size: cover;
+	object-fit: cover;
+}
+
+.conta {
+	width: 1200px;
+	height: 70px;
+	margin: 0 auto;
+  box-shadow: 5px 5px 15px 5px grey;
+}
+
+.sweq {
+	display: flex;
+	margin-top: 30px;
+	align-items: center;
+}
+
+.sera a {
+	margin-left: 75px;
+}
+.sser {
+	color: cadetblue;
+	margin-right: 140px;
+	margin-left: 10px;
+	margin-top: 18px;
+}
+
+.music {
+	color: brown;
+}
+.video {
+	color: blueviolet;
+}
+.ifram {
+	color: red;
+}  
+.as{
+	color: rgb(16, 37, 178);
+	margin-left: 50px;
+	margin-top: 20px;
+}
+
+.gh{
+	color: rgb(0, 255, 13);
+	margin-left: 25px;
+	margin-top: 10px;
+	font-weight: bold;
+}
+
+.ing {
+	width: 400px;
+	height: 400px;
+	margin-left: 30px;
+	margin-top: 10px;
+}

@@ -1,0 +1,43 @@
+body {
+	background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5pmzAeLJ05D2oR2ydqbOBJV6g36bKhsWKVg&s);
+	background-repeat: no-repeat;
+		background-size: 1400px 1005px;
+	object-fit: cover;
+}
+
+
+.qasera {
+	display: inline-block;
+	width: 350px;
+	height: 1200px;
+	margin-left: 30px;
+}
+
+.track {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  margin: 10px 0;
+  background: #f9f9f9;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.track p {
+  margin: 0 0 5px 0;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.contar {
+	width: 500px;
+	height: 45px;
+	padding: 0;
+	margin: 0 auto;
+  box-shadow: 5px 5px 15px 5px grey;
+	color: cornflowerblue;
+}
+
+.jui {
+	margin-left: 15px;
+	color: chocolate;
+}
